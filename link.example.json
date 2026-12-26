@@ -1,0 +1,20 @@
+{
+  "radio_port": "/dev/serial0",
+  "radio_baud": 115200,
+  "air_bps": 19200,
+  "duty_seconds_per_hour": 36,
+  "alert_reserve_s": 2,
+
+  "rtcm_host": "127.0.0.1",
+  "rtcm_port": 5015,
+  "rtkbase_settings": "/home/rtkbase/rtkbase/settings.conf",
+  "position": null,
+  "keep_signals": "GPS:1C,2L,2X,5Q,5X GAL:1C,1X,7Q,7X,5Q,5X",
+  "hold_interval_s": 30,
+  "fast_interval_s": 1,
+
+  "alert_name": "Clear the area",
+  "alert_port": 4701,
+  "web": "http://127.0.0.1:8080/api/ingest",
+  "mowers": {"1": "Mower 1", "2": "Mower 2"}
+}
